@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Adidas", "img": "/image/adidas.png" },
+  { "id": 2, "name": "Beta", "img": "/image/Bata.png" },
+  { "id": 3, "name": "Digi Sphere", "img": "/image/digi.png" },
+  { "id": 4, "name": "Global Desi", "img": "/image/global.png" },
+  { "id": 5, "name": "Puma", "img": "/image/puma.png" },
+  { "id": 6, "name": "Biba", "img": "/image/biba.png" }
+]

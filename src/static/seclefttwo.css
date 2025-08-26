@@ -1,0 +1,70 @@
+.sectwoleft-1{
+    width: 90%;
+}
+.sec-two-inr{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+}
+.sectwoleft-name{
+    margin: 8px 3px;
+} 
+.sectwoleft-name p{
+    font-family: Quicksand;
+    font-size: 19px;
+    font-weight: 600;
+    color: rgb(127, 84, 84);
+}
+.sectwo-cart{
+    display: flex;
+}
+
+.sec-cart-con{
+    width: 100%;
+    padding: 20px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0px 10px;
+}
+.sec-img img{
+    width: 150px;
+    height: 130px;
+}
+
+.sec-con-box{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sec-con-box p{
+    width: 100%;
+     margin: 3px 0px;
+    overflow: hidden;
+    height: 25px;
+    display: flex;
+    padding: 2px;
+    justify-content: center;
+
+}
+.sec-con-box button{
+    width: 130px;
+    margin: 3px 0px;
+    background: none;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 4px 0px;
+    box-shadow: 1px 2px 4px rgb(152, 136, 136);
+    border-radius: 5px;
+}
+.sec-con-box button a{
+    text-decoration: none;
+    color: rgb(52, 18, 18);
+    
+}

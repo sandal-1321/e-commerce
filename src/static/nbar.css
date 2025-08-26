@@ -1,0 +1,41 @@
+.nav-sec1,.nav-sec1-sec1,.nav-sec1-sec2,.nav-sec1-sec3{
+    display: flex;
+    align-items: center;
+}
+.nav-sec1{
+    justify-content:space-between;
+    background:linear-gradient(rgba(244, 212, 212, 0.2)) ;
+}
+.nav-sec1-sec1{
+    width: 15%;
+    justify-content: space-evenly;
+}
+.nav-sec1-sec1 .faq,.hel,.sup{
+     cursor: pointer;
+}
+.nav-sec1-sec2{
+    width: 70%;
+    justify-content: center;
+}
+.nav-sec1-sec2 h1{
+    font-family: Lato;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: rgb(52, 21, 21);
+    cursor: pointer;
+}
+
+.nav-sec1-sec3{
+    width: 15%;
+    justify-content: center;
+}
+.nav-sec1-sec3 p{
+    font-size: 18px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.nav-sec1-sec3 span{
+    color: rgb(189, 75, 75);
+    cursor: pointer;
+    font-size: 19px;
+}

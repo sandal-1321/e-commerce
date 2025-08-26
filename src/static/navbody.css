@@ -1,0 +1,73 @@
+.nav-sec2{
+    display: flex;
+    height: 60px;
+    align-items: center;
+    background:linear-gradient(rgba(244, 212, 212, 0.2)) ;
+}
+.nav-sec2-sec1{
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-sec2-sec1 .sea-pro{
+    width: 70%;
+    border: 2px solid rgb(51, 23, 23);
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    background-color: white;
+} 
+.nav-sec2-sec1 input{
+    width: 87%;
+    color: rgba(37, 12, 12, 0.7);
+    padding: 5px 2px 5px 5px;
+    font-size: 18px;
+    border-top-left-radius:7px ;
+    border-bottom-left-radius:7px ;
+    outline: none;
+    border: none;
+}
+.nav-sec2-sec1 span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: rgb(97, 55, 55);
+    padding: 0px 2px 0px 2px;
+    width: 13%;
+    height: 35px;
+    align-items: center;
+}
+.nav-sec2-sec1  .fa-searchengin{
+    font-size: 25px;
+    color: rgb(244, 212, 212);
+}
+.nav-sec2-sec2{
+    width: 50%;
+}
+.nav-sec2-sec2 ul li{
+    color: rgb(51, 23, 23);
+    display: inline;
+    margin: 0px 20px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 400;
+}
+.nav-sec2-sec2 ul li a{
+    text-decoration: none;
+    color: rgb(51, 23, 23);
+}
+.nav-sec2-sec3{
+    text-align: center;
+    width: 15%;
+}
+.nav-sec2-sec3 p{
+    color: rgb(51, 23, 23);
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+}
+.nav-sec2-sec3 span{
+    margin-left: 5px;
+}

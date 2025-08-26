@@ -1,0 +1,59 @@
+.sec-rig-two-main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+}
+
+.sec-rig-two-1{
+    height: 70vh;
+    width: 100%;
+    padding: 10px 30px;
+}
+.sec-rig-two-2{
+    display: flex;
+    align-items: center;
+    height: 10%;
+}
+.sec-rig-two-2 p{
+    font-weight: 500;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    word-spacing: 1px ;
+}
+.sec-rig-two-4{
+    background-color: rgba(235, 220, 220, 0.2);
+    padding: 5px 8px;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 10px;
+    transition-duration: 2s;
+    box-shadow: 3px 5px 10px rgba(49, 44, 44, 0.2);
+}
+.sec-rig-two-4:hover{
+    box-shadow: -3px -5px 7px rgba(49, 44, 44, 0.2),2px 3px 4px rgba(49, 44, 44, 0.2);
+    transform: translateY(-10px);
+    
+}
+
+.sec-rig-two-3{
+    display: grid;
+    height: 90%;
+    grid-template-columns: repeat(3, 27%);
+    grid-template-rows: repeat(2, 30%);
+    justify-content: space-evenly;
+    row-gap: 38px;
+    padding-top: 50px
+}
+.rig-in-img{
+    height: 80%;
+    text-align: center;
+}
+.rig-in-bname{
+    height: 20%;
+}
+.rig-in-bname p{
+    font-size: 19px;
+    letter-spacing: 1px;
+}

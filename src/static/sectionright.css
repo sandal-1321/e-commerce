@@ -1,0 +1,21 @@
+.sec-righ-main{
+    width: 100%;
+    padding: 5px 3px;
+}
+.sec-righ{
+    width: 97%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sec-righ-1{
+    width: 100%;
+}
+.sl img{
+    height: 72vh;
+    display: flex;
+}
+.sec-2-righ{
+    margin-top: 30px;
+    width: 100%;
+}
